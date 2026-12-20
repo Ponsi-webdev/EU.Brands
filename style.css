@@ -101,3 +101,5 @@ body[data-cat=home],body[data-cat=services]{--mv:wig}body[data-cat=work]{--mv:bo
 
 .mq i.lg{background:var(--ivory);border:1px solid var(--gold);border-radius:3px;padding:10px 14px;opacity:1;width:auto;height:auto;flex:none;display:block}.mq i.lg svg{width:136px;height:56px;display:block;fill:none;stroke:none}
 .pts span{display:inline-flex;align-items:center;gap:8px}.pts span:before{content:"\2713";width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:12px;font-weight:700;flex:none}
+
+#pg{background:rgba(11,31,58,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-color:rgba(198,161,91,.7)}
